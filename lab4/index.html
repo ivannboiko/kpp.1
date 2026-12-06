@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journey</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="header__logo" href="#">Journey</a>
+        <nav class="header__right">
+            <a class="icon icon--calendar" href="#" title="Calendar"></a>
+            <a class="icon icon--forum" href="#" title="Forum"></a>
+            <a class="icon icon--journey" href="#" title="Journey"></a>
+            <span class="header__line"></span>
+            <p class="header__welcome">Welcome, <a href="#">Log In</a> or <a href="#">Sign Up</a></p>
+        </nav>
+    </header>
+
+    <main class="main">
+        <form class="modal" action="#" method="post">
+            <span class="modal__square"></span>
+            <div class="modal__head">
+                <h1 class="modal__title">Sign Up</h1>
+                <a class="modal__login" href="#">Log In</a>
+            </div>
+
+            <div class="social">
+                <a class="social__btn social__btn--fb" href="#"><span class="social__icon"><img src="img/fb.png" width="10" height="20" alt=""></span><span class="social__text">Facebook</span></a>
+                <a class="social__btn social__btn--google" href="#"><span class="social__icon"><img src="img/gplus.png" width="25" height="16" alt=""></span><span class="social__text">Google</span></a>
+            </div>
+
+            <div class="divider"><span>or</span></div>
+
+            <input class="field field--first" type="text" name="first_name" placeholder="First Name" value="Jason" autofocus>
+            <input class="field" type="text" name="last_name" placeholder="Last Name">
+            <input class="field" type="email" name="email" placeholder="Email">
+            <input class="field" type="password" name="password" placeholder="Choose Password">
+            <input class="field" type="password" name="password_confirm" placeholder="Confirm Password">
+
+            <label class="check">
+                <input class="check__input" type="checkbox" name="agree" checked>
+                <span class="check__box"></span>
+                <span class="check__text">Agree our <a href="#">Terms &amp; Conditions</a></span>
+            </label>
+
+            <button class="submit" type="submit">Create Account</button>
+        </form>
+    </main>
+</body>
+</html>
