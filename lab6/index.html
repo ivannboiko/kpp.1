@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architect — Design &amp; Architecture</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&amp;subset=latin,cyrillic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ========== Верхнє меню (Flexbox) ========== -->
+    <header class="nav">
+        <a class="nav__logo" href="#">
+            <span class="nav__logo-icon"><img src="img/logo-icon.png" alt=""></span>
+            <span class="nav__logo-text">Architect</span>
+        </a>
+        <ul class="nav__menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Architecture design</a></li>
+            <li><a href="#">Strange buildings</a></li>
+            <li><a href="#">Magazine</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">News</a></li>
+        </ul>
+        <a class="nav__search" href="#"><i class="fa fa-search"></i></a>
+    </header>
+
+    <!-- ========== The latest news (Flexbox) ========== -->
+    <section class="hero">
+        <h1 class="hero__title">The latest news on design &amp; architecture</h1>
+        <div class="hero__btns">
+            <a class="btn btn--green" href="#">Subscribe Now</a>
+            <a class="btn btn--cyan" href="#">Best Articles</a>
+        </div>
+    </section>
+
+    <!-- ========== Most popular posts (Flexbox) ========== -->
+    <section class="popular">
+        <div class="wrap">
+            <h2 class="title">Most popular posts</h2>
+            <div class="posts">
+                <div class="posts__col">
+                    <a class="post" href="#"><img src="img/p1.jpg" alt=""><h3 class="post__name">Vanglo House By LWPAC in Canada</h3></a>
+                    <a class="post" href="#"><img src="img/p2.jpg" alt=""><h3 class="post__name">Royal Blossom Hotel &amp; Spa in USA</h3></a>
+                </div>
+                <div class="posts__col">
+                    <a class="post" href="#"><img src="img/p3.jpg" alt=""><h3 class="post__name">Sunrise Expanse Hotel in USA</h3></a>
+                    <a class="post" href="#"><img src="img/p4.jpg" alt=""><h3 class="post__name">Sunset Shack Hotel in Spain</h3></a>
+                </div>
+                <div class="posts__col">
+                    <a class="post" href="#"><img src="img/p5.jpg" alt=""><h3 class="post__name">Stargaze Resort &amp; Spa in USA</h3></a>
+                    <a class="post" href="#"><img src="img/p6.jpg" alt=""><h3 class="post__name">Glorious Expanse Hotel in France</h3></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Our most popular clients (CSS Grid) ========== -->
+    <section class="clients">
+        <h2 class="clients__title">Our most popular clients</h2>
+        <div class="clients__line"></div>
+        <div class="clients__logos">
+            <img src="img/np.png" alt="National Post">
+            <img src="img/dryme.png" alt="Dryme">
+            <img src="img/hh.png" alt="Canadian House &amp; Home">
+            <img src="img/journy.png" alt="Journy">
+        </div>
+    </section>
+
+    <!-- ========== Top rated (CSS Grid) ========== -->
+    <section class="rated">
+        <h2 class="title">Top rated</h2>
+        <div class="rated__grid">
+            <img src="img/g1.jpg" alt=""><img src="img/g2.jpg" alt=""><img src="img/g3.jpg" alt=""><img src="img/g4.jpg" alt="">
+            <img src="img/g5.jpg" alt=""><img src="img/g6.jpg" alt=""><img src="img/g7.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- ========== Hot news (CSS Grid) ========== -->
+    <section class="hot">
+        <div class="wrap">
+            <h2 class="title">Hot news</h2>
+            <div class="hot__list">
+                <div class="hot__row hot__row--a">
+                    <a class="news news--wide" href="#">
+                        <img src="img/h1.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name">Prophecy Hotel &amp; Spa in Emirate</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                    <a class="news news--small" href="#"><img src="img/h2.jpg" alt=""><h3 class="news__name">Nebula Hotel in Spain</h3></a>
+                </div>
+                <div class="hot__row hot__row--b">
+                    <a class="news news--tall" href="#">
+                        <img src="img/h3.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name">Western Pyramid Resort in Egypt</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                    <a class="news news--tall" href="#">
+                        <img src="img/h4.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name">Grand Meadows Resort in Maldives</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="hot__row hot__row--b">
+                    <a class="news news--tall" href="#">
+                        <img src="img/h5.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name">Wanderlust Resort in Tenerife</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                    <a class="news news--tall" href="#">
+                        <img src="img/h6.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name news__name--clip">Twin Sanctuary Hotel in Great Bri&shy;tain</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="hot__row hot__row--c">
+                    <a class="news news--small" href="#"><img src="img/h7.jpg" alt=""><h3 class="news__name">Prism Hotel in Ireland</h3></a>
+                    <a class="news news--wide" href="#">
+                        <img src="img/h8.jpg" alt="">
+                        <div class="news__body">
+                            <h3 class="news__name">King's Shroud Resort in Spain</h3>
+                            <p class="news__text">Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or sometimes sand and soil and It is a great way to decorate your outdoor.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Підвал (CSS Grid) ========== -->
+    <footer class="footer">
+        <div class="wrap footer__in">
+            <p class="footer__text"><span>All Rights Reserved © 2014</span> architect.com - Interior Design &amp; Architecture Magazine</p>
+            <img src="img/lioit.png" alt="LIOIT">
+        </div>
+    </footer>
+</body>
+</html>

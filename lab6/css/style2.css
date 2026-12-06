@@ -1,0 +1,15 @@
+/* Версія 2: фони рухаються повільніше за контент (parallax без background-attachment: fixed) */
+.hero, .clients { position: relative; overflow: hidden; background: none; }
+.hero > *:not(.px), .clients > *:not(.px) { position: relative; z-index: 1; }
+.px {
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: 0;
+    will-change: transform;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.px--hero { background-image: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), url("../img/header-bg.jpeg"); }
+.px--clients { background-image: url("../img/parallax-bg.jpeg"); }
