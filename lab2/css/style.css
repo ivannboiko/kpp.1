@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Myriad Pro", "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Фіксована ширина 1280px по центру екрана */
+.page {
+    width: 1280px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+/* ---------- Лого ---------- */
+.header {
+    height: 180px;
+    padding-top: 46px;
+}
+
+.logo {
+    display: inline-block;
+    font-size: 80px;
+    line-height: 1;
+    color: #4bcaff;
+}
+
+.logo__dark {
+    color: #000000;
+}
+
+/* ---------- Верхнє меню ---------- */
+.menu {
+    height: 69px;
+    background: #35444f;
+    text-align: center;
+    font-size: 0; /* прибирає проміжки між inline-block */
+}
+
+.menu__link {
+    display: inline-block;
+    padding: 0 40px;
+    font-size: 24px;
+    line-height: 69px;
+    color: #ffffff;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+}
+
+.menu__link:hover,
+.menu__link--active {
+    background: #222f3a;
+    border-color: #818181;
+}
+
+/* ---------- Бічне меню + картинка ---------- */
+.main {
+    margin-top: 51px;
+    font-size: 0;
+}
+
+.sidebar {
+    display: inline-block;
+    vertical-align: top;
+    width: 344px;
+    height: 399px;
+    border: 1px solid #35444f;
+}
+
+.sidebar__link {
+    display: block;
+    height: 79.4px;
+    padding-left: 42px;
+    font-size: 26px;
+    line-height: 79.4px;
+    color: #485863;
+}
+
+.sidebar__link--sub {
+    padding-left: 68px;
+}
+
+.sidebar__link:hover,
+.sidebar__link--active {
+    background: #dbdbdb;
+    color: #000000;
+}
+
+.content {
+    display: inline-block;
+    vertical-align: top;
+    width: 884px;
+    margin-left: 52px;
+}
+
+/* Рамка: картинка по центру і по горизонталі, і по вертикалі */
+.frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 529px;
+    border: 1px solid #35444f;
+    overflow: hidden;
+}
+
+.frame__img {
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.frame:hover .frame__img {
+    transform: scale(1.12);
+}
+
+/* ---------- Текст ---------- */
+.text {
+    padding: 46px 35px 0 30px;
+    font-size: 17px;
+    line-height: 24px;
+    color: #2c2c2c;
+}
+
+.text p {
+    margin: 0 0 24px;
+}
+
+/* ---------- Футер ---------- */
+.footer {
+    height: 69px;
+    margin-top: 44px;
+    background: #b4b7ba;
+    font-size: 0;
+    line-height: 69px;
+}
+
+.footer__nav {
+    display: inline-block;
+    vertical-align: middle;
+    width: 900px;
+    padding-left: 30px;
+}
+
+.footer__link {
+    display: inline-block;
+    margin: 0 12px;
+    font-size: 28px;
+    line-height: 30px;
+    padding-bottom: 3px;
+    color: #0c1927;
+    border-bottom: 1px solid transparent;
+}
+
+.footer__link:hover,
+.footer__link--active {
+    color: #3181a6;
+    border-bottom-color: #3181a6;
+}
+
+.footer__copy {
+    display: inline-block;
+    vertical-align: top;
+    width: 380px;
+    height: 69px;
+    margin: 0;
+    padding-right: 35px;
+    font-size: 25px;
+    line-height: 69px;
+    text-align: right;
+    color: #000000;
+}
