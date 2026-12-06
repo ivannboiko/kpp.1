@@ -12,8 +12,7 @@ body {
     font-family: Verdana, "DejaVu Sans", Geneva, sans-serif;
     font-size: 14px;
     color: #434343;
-    /* фон на весь екран із збереженням пропорцій */
-    background: #2b2420 url("../img/bg.jpg") center center / cover no-repeat;
+        background: #2b2420 url("../img/bg.jpg") center center / cover no-repeat;
 }
 
 a {
@@ -21,7 +20,6 @@ a {
     color: #3cb878;
 }
 
-/* ---------- Header ---------- */
 .header {
     position: absolute;
     top: 0;
@@ -53,7 +51,6 @@ a {
     align-items: center;
 }
 
-/* Іконки зі спрайту (sprite.png) */
 .icon {
     display: block;
     margin-left: 28px;
@@ -106,7 +103,6 @@ a {
     text-decoration: underline;
 }
 
-/* ---------- Форма по центру (за вирахуванням хедера) ---------- */
 .main {
     display: flex;
     align-items: center;
@@ -152,7 +148,6 @@ a {
     line-height: 18px;
 }
 
-/* ---------- Соцкнопки ---------- */
 .social {
     display: flex;
     justify-content: space-between;
@@ -189,7 +184,6 @@ a {
     text-align: center;
 }
 
-/* ---------- Розділювач or ---------- */
 .divider {
     position: relative;
     height: 16px;
@@ -212,7 +206,6 @@ a {
 .divider::before { left: 0; }
 .divider::after { right: 0; }
 
-/* ---------- Поля ---------- */
 .field {
     display: block;
     width: 322px;
@@ -237,13 +230,11 @@ a {
     color: #bebebe;
 }
 
-/* стан "в фокусі" (клік / введення тексту) */
 .field:focus {
     border-color: transparent;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
 }
 
-/* ---------- Чекбокс ---------- */
 .check {
     display: flex;
     align-items: center;
@@ -291,7 +282,6 @@ a {
     border-color: #3cb878;
 }
 
-/* ---------- Кнопка ---------- */
 .submit {
     display: block;
     width: 322px;

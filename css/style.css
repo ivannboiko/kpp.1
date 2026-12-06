@@ -32,7 +32,6 @@ body {
     padding: 30px 20px 60px;
 }
 
-/* "Вікно браузера" */
 .win {
     display: block;
     color: inherit;
@@ -63,7 +62,6 @@ a.win:hover {
 .win__bar i:nth-child(3) { background: #28c840; }
 .win__bar span { margin-left: 10px; font-size: 12px; color: #7d8a97; }
 
-/* Прев'ю: iframe 1280x800 зменшений у 0.25 раза = 320x200 */
 .win__view { position: relative; width: 318px; height: 200px; overflow: hidden; background: #fff; }
 .win__view iframe {
     width: 1280px;

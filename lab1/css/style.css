@@ -14,7 +14,6 @@ a {
     text-decoration: none;
 }
 
-/* Header / menu */
 .header {
     height: 81px;
     background-color: #ffffff;
@@ -37,7 +36,6 @@ a {
     color: #16a085;
 }
 
-/* Hero image */
 .hero {
     height: 790px;
     overflow: hidden;
@@ -51,7 +49,6 @@ a {
     object-fit: cover;
 }
 
-/* Content */
 .content {
     padding: 51px 100px 94px;
     text-align: center;
@@ -88,7 +85,6 @@ a {
     border-radius: 3px;
 }
 
-/* Footer */
 .footer {
     padding: 38px 102px 40px;
     text-align: right;

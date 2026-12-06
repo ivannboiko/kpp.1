@@ -1,4 +1,3 @@
-/* Версія 2: фони рухаються повільніше за контент (parallax без background-attachment: fixed) */
 .hero, .clients { position: relative; overflow: hidden; background: none; }
 .hero > *:not(.px), .clients > *:not(.px) { position: relative; z-index: 1; }
 .px {
