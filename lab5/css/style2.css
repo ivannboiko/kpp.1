@@ -1,0 +1,25 @@
+body { padding: 30px 27px; }
+.pricing2 { width: 1140px; }
+.pricing2 thead th { height: 110px; font-size: 20px; font-weight: 700; color: #484848; border-bottom: 1px solid #d2d2d2; }
+.pricing2 thead th i { display: block; margin-bottom: 8px; font-size: 26px; color: #8b8b8b; }
+.pricing2 thead th:nth-child(odd)  { background: #f2f2f2; }
+.pricing2 thead th:nth-child(even) { background: #e3e3e3; }
+.pricing2 thead th.title2 { background: #fafafa; }
+.title__small2 { display: block; font-size: 15px; font-weight: 700; }
+.title__big2 { display: block; font-size: 20px; font-weight: 700; margin-top: 4px; }
+
+.pricing2 tbody td { height: 165px; font-size: 16px; line-height: 24px; border-bottom: 2px solid #d9d9d9; border-left: 0; }
+.pricing2 tbody td:nth-child(2n)     { background: #e3e3e3; }
+.pricing2 tbody td:nth-child(2n + 1) { background: #f2f2f2; }
+
+.pricing2 .plan2 { height: 165px; color: #fff; padding: 0 20px; border-bottom: 2px solid rgba(255,255,255,.35); }
+.plan2__name { display: block; font-size: 25px; font-weight: 700; }
+.plan2__price { display: block; font-size: 38px; font-weight: 700; margin: 8px 0 14px; white-space: nowrap; }
+.plan2__price sup { font-size: 19px; vertical-align: top; position: relative; top: -3px; }
+.plan2__price small { font-size: 14px; }
+.btn.btn--dark { background: #414141; min-width: 144px; padding: 11px 0 10px; border-bottom-width: 4px; }
+.pricing2 tbody th { background: none; }
+.pricing2 tbody .plan--standard { background: #89c331; }
+.pricing2 tbody .plan--ultimate { background: #f04a56; }
+.pricing2 tbody .plan--premium  { background: #20807c; }
+.pricing2 thead th.title2 { background: #fafafa; }

@@ -1,0 +1,96 @@
+/* Шрифт з макета — Arimo (Regular + Bold) */
+@font-face {
+    font-family: "Arimo";
+    font-weight: 400;
+    font-style: normal;
+    src: local("Arimo"),
+         url("../fonts/arimo-regular.woff") format("woff"),
+         url("../fonts/arimo-regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Arimo";
+    font-weight: 700;
+    font-style: normal;
+    src: local("Arimo Bold"), local("Arimo-Bold"),
+         url("../fonts/arimo-bold.woff") format("woff"),
+         url("../fonts/arimo-bold.ttf") format("truetype");
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 24px 22px;
+    background: #3a4965;
+    font-family: "Arimo", Arial, sans-serif;
+    color: #484848;
+    text-transform: uppercase;
+}
+
+.pricing {
+    width: 1140px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: #f2f2f2;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+}
+.pricing th, .pricing td { padding: 0; font-weight: 400; }
+
+/* ---------- шапка ---------- */
+.pricing .title { background: #fafafa; height: 70px; }
+.pricing .title-big { background: #fafafa; }
+.title__small { display: block; font-size: 19px; font-weight: 700; margin-top: 18px; }
+.title__big { display: block; font-size: 30px; font-weight: 700; line-height: 34px; }
+
+.pricing .plan { height: 70px; color: #fff; font-size: 25px; font-weight: 700; }
+.plan--standard { background: #89c331; }
+.plan--ultimate { background: #f04a56; }
+.plan--premium,  .btn--premium  { background: #20807c; }
+.pricing .plan--ultimate { font-size: 31px; }
+
+/* ---------- ціни ---------- */
+.price { background: #fafafa; height: 86px; white-space: nowrap; }
+.price__cur { font-size: 62px; font-weight: 700; line-height: 1; vertical-align: middle; }
+.price__side { display: inline-block; vertical-align: middle; text-align: left; line-height: 1; margin-top: 6px; }
+.price__cents { display: block; font-size: 25px; font-weight: 700; }
+.price__per { display: block; font-size: 19px; margin-top: 4px; }
+
+/* ---------- рядки властивостей ---------- */
+.pricing tbody th, .pricing tbody td { height: 69px; font-size: 16px; }
+.pricing:not(.pricing2) tbody tr:nth-child(odd) > * { background: #f2f2f2; }
+.pricing:not(.pricing2) tbody tr:nth-child(even) > * { background: #e3e3e3; }
+.pricing tbody th i { margin-right: 8px; font-size: 24px; color: #8b8b8b; vertical-align: middle; }
+.pricing tbody th { color: #484848; }
+.pricing tbody td { border-left: 1px solid #fafafa; }
+.pricing tbody td[colspan] { border-left: 1px solid #fafafa; }
+
+/* ---------- кнопки ---------- */
+.pricing tfoot th, .pricing tfoot td { height: 110px; background: #eee; }
+.pricing tfoot th { background: #ddd; }
+
+.btn {
+    display: inline-block;
+    min-width: 192px;
+    padding: 14px 0 12px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    border-bottom: 7px solid rgba(0, 0, 0, .15);
+    background: #484848;
+    transition: transform .15s, filter .15s, border-width .15s;
+}
+.btn--contact { padding: 16px 0 12px; }
+.btn:hover { filter: brightness(1.12); transform: translateY(2px); border-bottom-width: 5px; }
+.btn:active { transform: translateY(5px); border-bottom-width: 2px; }
+
+.switch { text-align: center; margin-top: 18px; text-transform: none; }
+.switch a { color: #fff; opacity: .7; text-decoration: none; }
+.switch a:hover { opacity: 1; }
+
+.btn.btn--standard { background: #89c331; }
+.btn.btn--ultimate { background: #f04a56; }
+.btn.btn--premium { background: #20807c; }
